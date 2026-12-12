@@ -1,16 +1,128 @@
 <!doctype html>
-<html lang="en"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Support | PIXEL WAR: Conquest</title>
-<style>body{background:#101218;color:#f2f4f8;font:1rem/1.65 system-ui,sans-serif;margin:0}main{max-width:43rem;margin:auto;padding:3rem 1.4rem}h1,h2{line-height:1.25}h2{margin-top:2rem}a{color:#77e8ca;overflow-wrap:anywhere}</style>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Support | PIXEL WAR: Conquest</title>
+  <meta name="description" content="Resume a battle, sync PIXEL WAR: Conquest with iCloud, restore purchases, report an ad or contact support.">
+  <style>
+    * { box-sizing: border-box }
+    html { background: #020b15; scroll-padding-top: 1rem }
+    body {
+      margin: 0; color: #c4d7e9; font: 1rem/1.55 system-ui, sans-serif;
+      background: radial-gradient(ellipse 44rem 26rem at 50% 0, #073454, transparent);
+    }
+    main { max-width: 45rem; margin: auto; padding: clamp(1rem, 4vw, 2rem) 1rem 3rem }
+    h1, h2, strong, dt { color: #f6faff }
+    h1, h2 { line-height: 1.2; margin: 0 }
+    h1 { font-size: clamp(1.95rem, 5vw, 2.5rem); letter-spacing: -.03em }
+    h2 { font-size: 1.28rem; border-left: .22rem solid #21eee7; padding-left: .65rem }
+    a { color: #68f5e1; text-underline-offset: .18em; overflow-wrap: anywhere }
+    a:hover { color: white }
+    a:focus-visible { outline: .16rem solid #ffd475; outline-offset: .22rem }
+    .brand { display: flex; gap: .65rem; align-items: center; font-size: .9rem; font-weight: 750; letter-spacing: .06em; color: #87e7ff; margin: .5rem 0 }
+    nav { display: flex; gap: .5rem; flex-wrap: wrap; margin-top: 1.15rem }
+    nav a { padding: .62rem .85rem; min-height: 44px; background: #092239; border: 1px solid #275878; border-radius: .8rem; text-decoration: none; font-weight: 600 }
+    section {
+      margin-top: 1rem; border-radius: 1.15rem; border: 1px solid #295274;
+      background: linear-gradient(145deg, #102c44, #071726 76%);
+      padding: clamp(1rem, 4vw, 1.55rem);
+    }
+    section:target { border-color: #28dede }
+    p, ol, dl { margin: .8rem 0 0 }
+    ol { padding-left: 1.35rem }
+    li { padding-left: .25rem }
+    li + li { margin-top: .6rem }
+    li::marker { color: #57eee7; font-weight: 700 }
+    dl { padding-top: .25rem }
+    dt { font-weight: 700; margin-top: .65rem }
+    dd { margin: 0 }
+    .note { color: #ffdfa0; padding: .75rem .9rem; background: #322921; border-radius: .75rem }
+    .note strong { color: inherit }
+    .contact { display: inline-block; margin: 1rem 0 .25rem; border-radius: .8rem; text-decoration: none;
+      background: linear-gradient(#7bffe3, #16d5bb); color: #031b24; font-weight: 750; padding: .75rem 1.15rem }
+    .contact:hover { color: #031b24; background: #98ffed }
+    footer a { display: inline-block; margin-top: .6rem; padding: .7rem 0 }
+  </style>
+</head>
+<body>
 <main>
-<h1>PIXEL WAR: Conquest Support</h1>
-<h2>Continue a saved battle</h2>
-<p>Tap <strong>Continue Battle</strong> at the top of the main menu. You can also select the saved sector in Campaign.</p>
-<h2>Restore purchases</h2>
-<p>Open <strong>Network Appearance</strong>, scroll down and tap <strong>Restore Purchases</strong>. Use the same App Store account you used to buy Remove Ads, Ultimate or an appearance.</p>
-<h2>Report an ad</h2>
-<p>After closing the ad, open <strong>Settings → Privacy → Report the last ad</strong>. The game prepares an email with the display time and the ad response ID when available. Add a description and send it from your email app.</p>
-<h2>Contact support</h2>
-<p><a href="mailto:vlad.tarvov@gmail.com?subject=PIXEL%20WAR%20Support">Email support</a> at <a href="mailto:vlad.tarvov@gmail.com">vlad.tarvov@gmail.com</a>. Include your iPhone model, iOS version and what you were doing when the issue happened.</p>
-<p><a href="../">Privacy Policy</a></p>
-</main></html>
+  <header>
+    <div class="brand">
+      <svg aria-hidden="true" width="30" height="30" viewBox="0 0 30 30" fill="#20cfff">
+        <rect x="1" y="1" width="8" height="8" rx="2"/><rect x="11" y="1" width="8" height="8" rx="2"/><rect x="21" y="1" width="8" height="8" rx="2"/>
+        <rect x="1" y="11" width="8" height="8" rx="2"/><rect x="11" y="11" width="8" height="8" rx="2" fill="#ff485c"/><path d="M15 12.5l2.5 2.5-2.5 2.5-2.5-2.5z" fill="white"/><rect x="21" y="11" width="8" height="8" rx="2"/>
+        <rect x="1" y="21" width="8" height="8" rx="2"/><rect x="11" y="21" width="8" height="8" rx="2"/><rect x="21" y="21" width="8" height="8" rx="2"/>
+      </svg>
+      PIXEL WAR: Conquest
+    </div>
+    <h1>Game Support</h1>
+    <nav aria-label="Help topics">
+      <a href="#icloud">iCloud saves</a>
+      <a href="#recovery">Missing progress</a>
+      <a href="#battle">Resume a battle</a>
+      <a href="#purchases">Purchases</a>
+      <a href="#report-an-ad">Report an ad</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="icloud">
+    <h2>Sync your iPhone and iPad</h2>
+    <p>Starting with <strong>version 2.0</strong>, PIXEL WAR automatically syncs your progress through iCloud. This includes your campaign, saved battle, stars, crystals, upgrades and achievements.</p>
+    <p class="note"><strong>Playing version 1.0?</strong> Your progress is on this device. Update the game on this device first, without deleting it. Version 1.0 has no in-game iCloud sync.</p>
+    <ol>
+      <li>Connect both devices to the internet. Use the same Apple Account for iCloud and version 2.0 or later on both.</li>
+      <li>On the device with your progress, return to the main menu. Open <strong>Settings → General</strong> in the game. Look for <strong>iCloud</strong> and tap <strong>Check sync</strong> below it.</li>
+      <li>Open the game on the second device. Return to the main menu if a battle is open. Tap <strong>Check sync</strong> there too and allow time for iCloud to update.</li>
+      <li>Compare your sector and stars on the Campaign Map before playing on the second device or removing the game from the first.</li>
+    </ol>
+    <p>Only one unfinished battle can carry over. If you play offline, reconnect and check your progress before switching devices.</p>
+  </section>
+
+  <section id="recovery">
+    <h2>Missing progress after reinstalling?</h2>
+    <p>Open the game with the original iCloud account. Before starting a new battle, use <strong>Settings → General → Check sync</strong>. Recovery from iCloud requires a save that synced before you deleted the app.</p>
+    <dl>
+      <dt>Automatic</dt>
+      <dd>iCloud is available. Changes can take time to reach another device. Check the actual progress there.</dd>
+      <dt>On this device only</dt>
+      <dd>On your iPhone or iPad, open <strong>Settings → [your name] → iCloud</strong>. Check that you’re signed in to the right account. Under <strong>See All</strong> or <strong>Show All</strong>, enable PIXEL WAR if it’s listed. Return to the game and tap <strong>Check sync</strong>.</dd>
+      <dt>Sync paused</dt>
+      <dd>Check that you’re using the original iCloud account and have free storage. Return to the main menu and try <strong>Check sync</strong> again.</dd>
+    </dl>
+    <p>If progress is still missing, keep the game installed on the device that has your save and <a href="#contact">contact support</a>.</p>
+  </section>
+
+  <section id="battle">
+    <h2>Resume a saved battle</h2>
+    <p>Tap <strong>Resume Battle</strong> at the top of the main menu. For a campaign battle, you can also open <strong>Map</strong> and tap <strong>Resume</strong> on the sector marked <strong>Saved Battle</strong>.</p>
+    <p>If you see <strong>Battle in Progress</strong>, choose the resume option to keep playing. Starting a different battle replaces your saved turn.</p>
+  </section>
+
+  <section id="purchases">
+    <h2>Restore purchases</h2>
+    <p>Use the Apple Account that made the purchase. Open <strong>Network Appearance → Store</strong>, scroll down and tap <strong>Restore Purchases</strong>. In version 1.0, scroll down in <strong>Network Appearance</strong>.</p>
+    <p>This restores eligible skins, bundles and ad removal. For campaign progress and earned crystals, use <a href="#icloud">iCloud saves</a>.</p>
+  </section>
+
+  <section id="report-an-ad">
+    <h2>Report an ad</h2>
+    <p>Open <strong>Settings → Support &amp; Privacy → Report the last ad</strong> as soon as possible. In version 1.0, look under <strong>Settings → Privacy</strong>.</p>
+    <p>The game prepares an email with the display time and the ad response ID when available. Add what concerned you and send it. If your email app doesn’t open, tap <strong>Copy report</strong> and paste it into an email.</p>
+    <p>If another ad has appeared or the button is unavailable, <a href="#contact">email support</a> with a description, the approximate time and where you saw the ad.</p>
+    <p>To review ad consent, tap <strong>Privacy Settings</strong> in the same section when available.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact support</h2>
+    <p>Include your iPhone or iPad model, iOS or iPadOS version and what happened. In version 2.0, the game version and build appear at the bottom of <strong>Settings</strong>. For sync issues, include the iCloud status on each device.</p>
+    <p>Please leave out passwords, verification codes and payment details.</p>
+    <a class="contact" href="mailto:vlad.tarvov@gmail.com?subject=PIXEL%20WAR%20Support">Email support</a>
+    <p><a href="mailto:vlad.tarvov@gmail.com">vlad.tarvov@gmail.com</a></p>
+  </section>
+  <footer><a href="../">Privacy Policy</a></footer>
+</main>
+</body>
+</html>
